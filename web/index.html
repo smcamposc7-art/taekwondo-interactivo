@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taekwondo Interactivo · Proyecto de Ingeniería I · UNAD</title>
+  <meta name="description" content="Taekwondo Interactivo: aplicación multimedia educativa para consultar y repasar las técnicas básicas y el reglamento de puntuación del taekwondo. Proyecto de Ingeniería I - TIC, UNAD, 2026.">
+  <meta name="theme-color" content="#070A14">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="Sara Maily Campos Calderón">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Taekwondo Interactivo · UNAD">
+  <meta property="og:description" content="Aplicación multimedia para repasar técnicas básicas y el reglamento de puntuación del taekwondo. Proyecto de Ingeniería I - TIC, UNAD, 2026.">
+  <meta property="og:image" content="assets/img/hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Taekwondo Interactivo",
+    "description": "Aplicación multimedia educativa para consultar y repasar las técnicas básicas y el reglamento de puntuación del taekwondo.",
+    "author": { "@type": "Person", "name": "Sara Maily Campos Calderón" },
+    "inLanguage": "es",
+    "datePublished": "2026",
+    "educationalUse": "Aprendizaje",
+    "about": "Taekwondo"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Taekwondo Interactivo, volver al inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img" focusable="false">
+            <rect width="64" height="64" rx="18" fill="currentColor"></rect>
+            <path d="M16 20h32" stroke="#FFC24B" stroke-width="5" stroke-linecap="round"></path>
+            <path d="M32 21v26" stroke="#fff" stroke-width="6" stroke-linecap="round"></path>
+            <circle cx="32" cy="51" r="3.5" fill="#3B6CFF"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">Taekwondo <b>Interactivo</b></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Secciones del sitio">
+        <a href="#sinopsis">Sinopsis</a>
+        <a href="#problematica">Problemática</a>
+        <a href="#objetivos">Objetivos</a>
+        <a href="#publico">Público</a>
+        <a href="#produccion">Producción</a>
+        <a href="#galeria">Galería</a>
+        <a href="#sistema">Sistema</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#creditos">Créditos</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="https://taekwondo-interactivo-unad.surge.sh" target="_blank" rel="noopener">
+          Jugar
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            UNAD · Ingeniería Multimedia · 2026
+          </p>
+
+          <h1 class="hero-title" id="hero-title">
+            <span class="line line-1">Taekwondo</span>
+            <span class="line line-2">Interactivo</span>
+          </h1>
+
+          <p class="hero-lead">
+            Una aplicación multimedia para <strong>consultar y repasar</strong> las técnicas básicas
+            y el reglamento de puntuación del taekwondo, fuera del entrenamiento presencial.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="https://taekwondo-interactivo-unad.surge.sh" target="_blank" rel="noopener">
+              Jugar el prototipo
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#sinopsis">
+              Conocer el proyecto
+            </a>
+          </div>
+
+          <dl class="hero-stats">
+            <div><dt>Escenas</dt><dd>03</dd></div>
+            <div><dt>Temas</dt><dd>03</dd></div>
+            <div><dt>Preguntas</dt><dd>03</dd></div>
+            <div><dt>Unity Essentials</dt><dd>100%</dd></div>
+          </dl>
+        </div>
+
+        <figure class="hero-visual">
+          <div class="halo" aria-hidden="true"></div>
+          <img class="float float-l" src="assets/img/personaje-izq.webp" alt="" aria-hidden="true" width="439" height="941" loading="eager" decoding="async">
+          <img class="float float-r" src="assets/img/personaje-der.webp" alt="" aria-hidden="true" width="360" height="940" loading="eager" decoding="async">
+
+          <div class="device">
+            <div class="device-bar" aria-hidden="true">
+              <span></span><span></span><span></span>
+              <em>taekwondo-interactivo</em>
+            </div>
+            <img src="assets/img/hero.webp"
+                 alt="Pantalla de inicio del prototipo Taekwondo Interactivo, con el título del juego, el botón Comenzar y el control de sonido."
+                 width="1366" height="768" fetchpriority="high" decoding="async">
+          </div>
+
+          <figcaption class="live-badge"><span class="dot" aria-hidden="true"></span> Prototipo en línea · WebGL</figcaption>
+        </figure>
+      </div>
+
+      <a class="scroll-cue" href="#sinopsis" aria-label="Bajar a la sinopsis">
+        <span aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>Ap Chagi</span><i>◆</i><span>Dollyo Chagi</span><i>◆</i><span>Reglamento</span><i>◆</i>
+        <span>1 punto al tronco</span><i>◆</i><span>3 puntos a la cabeza</span><i>◆</i>
+        <span>Disciplina</span><i>◆</i><span>Respeto</span><i>◆</i><span>Técnica</span><i>◆</i>
+        <span>Ap Chagi</span><i>◆</i><span>Dollyo Chagi</span><i>◆</i><span>Reglamento</span><i>◆</i>
+        <span>1 punto al tronco</span><i>◆</i><span>3 puntos a la cabeza</span><i>◆</i>
+        <span>Disciplina</span><i>◆</i><span>Respeto</span><i>◆</i><span>Técnica</span><i>◆</i>
+      </div>
+    </div>
+    </div>
+
+    <!-- ============ 01 SINOPSIS ============ -->
+    <section class="section" id="sinopsis" aria-labelledby="sinopsis-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">01</span> Sinopsis</p>
+          <h2 id="sinopsis-title">Una experiencia para <em>repasar</em> y comprender</h2>
+        </header>
+
+        <div class="split">
+          <div class="prose reveal">
+            <p class="lead">
+              <strong>Taekwondo Interactivo</strong> es una aplicación educativa desarrollada en Unity
+              que reúne, en un mismo espacio, contenidos visuales e interactivos sobre las técnicas
+              básicas del taekwondo y el reglamento de puntuación.
+            </p>
+            <p>
+              El usuario recorre tres pantallas —inicio, menú y contenido—, consulta temas como
+              <strong>Ap Chagi</strong> y <strong>Dollyo Chagi</strong>, escucha música y efectos de
+              sonido, y pone a prueba lo aprendido con un cuestionario de tres preguntas con
+              retroalimentación inmediata.
+            </p>
+            <p>
+              La propuesta funciona como recurso complementario: no reemplaza el entrenamiento
+              presencial ni la orientación del instructor, sino que facilita repasar y consultar los
+              contenidos cuando el practicante está fuera del espacio de práctica.
+            </p>
+
+            <blockquote class="quote">
+              <p>“No busca reemplazar el entrenamiento presencial ni la orientación del instructor,
+              sino funcionar como un recurso complementario para reforzar los conocimientos
+              adquiridos durante las sesiones de práctica.”</p>
+              <cite>Fase 1 · Justificación del proyecto</cite>
+            </blockquote>
+          </div>
+
+          <aside class="ficha reveal" aria-label="Ficha técnica del proyecto">
+            <h3 class="ficha-title">Ficha del proyecto</h3>
+            <dl>
+              <div><dt>Proyecto</dt><dd>Taekwondo Interactivo</dd></div>
+              <div><dt>Tipo</dt><dd>Aplicación multimedia educativa</dd></div>
+              <div><dt>Autora</dt><dd>Sara Maily Campos Calderón</dd></div>
+              <div><dt>Institución</dt><dd>UNAD · ECBTI</dd></div>
+              <div><dt>Programa</dt><dd>Ingeniería Multimedia</dd></div>
+              <div><dt>Curso</dt><dd>Proyecto de Ingeniería I – TIC · 202456921</dd></div>
+              <div><dt>Grupo</dt><dd>202456921_35</dd></div>
+              <div><dt>Tutora</dt><dd>Lina Beatriz Forero Rojas</dd></div>
+              <div><dt>Año</dt><dd>2026</dd></div>
+              <div><dt>Plataforma</dt><dd>WebGL · navegador</dd></div>
+              <div><dt>Motor</dt><dd>Unity 6.6</dd></div>
+            </dl>
+            <a class="ficha-link" href="https://taekwondo-interactivo-unad.surge.sh" target="_blank" rel="noopener">
+              Abrir prototipo <span aria-hidden="true">↗</span>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 PROBLEMÁTICA ============ -->
+    <section class="section section-alt" id="problematica" aria-labelledby="problematica-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">02</span> Problemática abordada</p>
+          <h2 id="problematica-title">Aprender también <em>fuera del tatami</em></h2>
+        </header>
+
+        <div class="split split-wide">
+          <div class="prose reveal">
+            <p class="lead">
+              Los practicantes principiantes de taekwondo presentan dificultades para reforzar y
+              consultar las técnicas básicas fuera de los entrenamientos presenciales, debido a la
+              falta de recursos digitales interactivos y organizados.
+            </p>
+            <p>
+              Durante las clases reciben explicaciones y demostraciones del instructor, pero en
+              algunos casos no cuentan con una herramienta que les permita repasar de manera sencilla
+              y visual los movimientos aprendidos cuando se encuentran fuera del espacio de
+              entrenamiento.
+            </p>
+            <p>
+              Esta situación puede dificultar la continuidad del proceso de aprendizaje,
+              especialmente en quienes necesitan repetir y observar varias veces una técnica para
+              comprender correctamente sus movimientos.
+            </p>
+          </div>
+
+          <ul class="problem-cards reveal">
+            <li>
+              <span class="card-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              <h3>Falta de recursos organizados</h3>
+              <p>El material de consulta no siempre está reunido en un solo lugar digital.</p>
+            </li>
+            <li>
+              <span class="card-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <h3>Necesidad de repetición</h3>
+              <p>Observar varias veces una técnica ayuda a comprender sus movimientos.</p>
+            </li>
+            <li>
+              <span class="card-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9.3A4 4 0 0 1 12 7a4 4 0 0 1 7 3.7C19 15.6 12 20 12 20Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              </span>
+              <h3>Complemento, no reemplazo</h3>
+              <p>La aplicación acompaña el entrenamiento; no sustituye al instructor.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 OBJETIVOS ============ -->
+    <section class="section" id="objetivos" aria-labelledby="objetivos-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">03</span> Objetivos</p>
+          <h2 id="objetivos-title">Qué se propuso <em>lograr</em></h2>
+        </header>
+
+        <div class="objective-hero reveal">
+          <span class="objective-label">Objetivo general</span>
+          <p>
+            Diseñar una propuesta de aplicación multimedia interactiva que permita a los practicantes
+            principiantes de Taekwondo consultar y reforzar el aprendizaje de técnicas básicas
+            mediante contenidos visuales, audiovisuales e interactivos que complementen el
+            entrenamiento presencial.
+          </p>
+        </div>
+
+        <div class="objective-grid">
+          <article class="objective-card reveal">
+            <span class="num">01</span>
+            <p>Comprobar que los botones y las escenas funcionen correctamente.</p>
+          </article>
+          <article class="objective-card reveal">
+            <span class="num">02</span>
+            <p>Observar si los usuarios comprenden las instrucciones y el contenido.</p>
+          </article>
+          <article class="objective-card reveal">
+            <span class="num">03</span>
+            <p>Identificar problemas de visualización, navegación y uso.</p>
+          </article>
+          <article class="objective-card reveal">
+            <span class="num">04</span>
+            <p>Mejorar el diseño de las pantallas e integrar música y sonidos.</p>
+          </article>
+          <article class="objective-card reveal">
+            <span class="num">05</span>
+            <p>Corregir errores encontrados durante la revisión.</p>
+          </article>
+          <article class="objective-card reveal">
+            <span class="num">06</span>
+            <p>Publicar la versión mejorada del prototipo y reunir las evidencias.</p>
+          </article>
+        </div>
+
+        <p class="fineprint reveal">
+          Objetivo general planteado en la Fase 1. Objetivos específicos de la revisión y mejora de la Fase 4.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 04 PÚBLICO ============ -->
+    <section class="section section-alt" id="publico" aria-labelledby="publico-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">04</span> Público objetivo</p>
+          <h2 id="publico-title">Para quién está <em>pensado</em></h2>
+        </header>
+
+        <div class="audience">
+          <article class="audience-card audience-main reveal">
+            <span class="audience-tag">Usuarios principales</span>
+            <h3>Practicantes principiantes de taekwondo</h3>
+            <p>
+              Especialmente jóvenes que se encuentran en las primeras etapas de aprendizaje y
+              necesitan reforzar las técnicas básicas aprendidas durante los entrenamientos.
+            </p>
+            <ul class="chips" aria-label="Necesidades del usuario principal">
+              <li>Repasar técnicas</li>
+              <li>Consultar el reglamento</li>
+              <li>Practicar con preguntas</li>
+            </ul>
+          </article>
+
+          <article class="audience-card reveal">
+            <span class="audience-tag">Usuarios secundarios</span>
+            <h3>Instructores de taekwondo</h3>
+            <p>
+              Pueden utilizar la aplicación como material complementario para apoyar la explicación
+              y el repaso de algunas técnicas.
+            </p>
+            <ul class="chips" aria-label="Usos para instructores">
+              <li>Apoyo en clase</li>
+              <li>Repaso guiado</li>
+            </ul>
+          </article>
+        </div>
+
+        <ul class="context-row reveal" aria-label="Contexto de uso">
+          <li><span aria-hidden="true">◷</span> Fuera del horario de entrenamiento</li>
+          <li><span aria-hidden="true">⌂</span> Desde cualquier lugar con internet</li>
+          <li><span aria-hidden="true">▣</span> En computador, desde el navegador</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 05 LIBRO DE PRODUCCIÓN ============ -->
+    <section class="section" id="produccion" aria-labelledby="produccion-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">05</span> Libro de producción</p>
+          <h2 id="produccion-title">Cómo se <em>construyó</em> el proyecto</h2>
+          <p class="section-lead">
+            Producción individual organizada por fases: investigación, diseño, prototipado,
+            validación con usuarios y publicación final.
+          </p>
+        </header>
+
+        <div class="method reveal" aria-label="Horizonte metodológico del curso">
+          <span>Investigar</span><i aria-hidden="true">→</i>
+          <span>Diseñar</span><i aria-hidden="true">→</i>
+          <span>Prototipar</span><i aria-hidden="true">→</i>
+          <span>Evaluar</span><i aria-hidden="true">→</i>
+          <span>Publicar y comunicar</span>
+        </div>
+
+        <div class="split split-wide">
+          <ol class="timeline">
+            <li class="reveal">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-body">
+                <span class="tl-phase">Fase 1</span>
+                <h3>Identificación del problema</h3>
+                <p>
+                  Análisis del contexto, definición de la problemática, los usuarios y el objetivo
+                  general. Exploración de Unity y elaboración del mapa mental de arquitectura de
+                  sistemas multimedia interactivos.
+                </p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-body">
+                <span class="tl-phase">Fase 3</span>
+                <h3>Prototipado en Unity</h3>
+                <p>
+                  Construcción de las escenas, la interfaz, los recursos gráficos y los scripts en C#.
+                  Primera compilación y publicación del prototipo en WebGL.
+                </p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-body">
+                <span class="tl-phase">Fase 4</span>
+                <h3>Validación con usuarios</h3>
+                <p>
+                  Prueba con tres participantes (P1, P2 y P3) mediante una lista de observación.
+                  Registro de dificultades de navegación, legibilidad, retroalimentación y encuadre
+                  en pantallas de 1366×768.
+                </p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-body">
+                <span class="tl-phase">Fase 4</span>
+                <h3>Iteración y mejoras</h3>
+                <p>
+                  Ajustes de interfaz, audio global, navegación entre temas y retroalimentación del
+                  cuestionario. Publicación de la segunda versión del prototipo.
+                </p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <div class="tl-body">
+                <span class="tl-phase">Fase 5</span>
+                <h3>Publicación y comunicación</h3>
+                <p>
+                  Versión final en WebGL, sitio web del proyecto, documento técnico y video de
+                  socialización con los resultados del proceso.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <p class="timeline-note">
+            La línea de tiempo reúne las entregas desarrolladas durante el curso: identificación
+            del problema (Fase 1), prototipado (Fase 3), validación con usuarios y mejoras (Fase 4)
+            y publicación final (Fase 5).
+          </p>
+
+          <div class="production-side">
+            <article class="panel reveal">
+              <h3>Validación y mejoras</h3>
+              <p class="panel-sub">Hallazgos de la prueba con usuarios y acciones aplicadas.</p>
+
+              <div class="finding">
+                <p class="finding-problem">Recorte de elementos en pantallas de 1366×768.</p>
+                <p class="finding-fix"><span aria-hidden="true">✓</span> Ajuste de la interfaz y escalado del lienzo.</p>
+              </div>
+              <div class="finding">
+                <p class="finding-problem">Retroalimentación poco visible al responder.</p>
+                <p class="finding-fix"><span aria-hidden="true">✓</span> Panel con color, mensaje claro y contador de aciertos.</p>
+              </div>
+              <div class="finding">
+                <p class="finding-problem">No había retroceso directo a la técnica anterior.</p>
+                <p class="finding-fix"><span aria-hidden="true">✓</span> Botón <em>Tema anterior</em> en el contenido.</p>
+              </div>
+              <div class="finding">
+                <p class="finding-problem">Dudas sobre el área clicable de las respuestas.</p>
+                <p class="finding-fix"><span aria-hidden="true">✓</span> Opciones delimitadas y con cambio de color.</p>
+              </div>
+              <div class="finding">
+                <p class="finding-problem">Se solicitó audio y refuerzo del contenido.</p>
+                <p class="finding-fix"><span aria-hidden="true">✓</span> Música, sonidos de clic y botón <em>Repasar técnica</em>.</p>
+              </div>
+            </article>
+
+            <article class="panel panel-evidence reveal">
+              <div class="evidence-copy">
+                <span class="evidence-tag">Evidencia</span>
+                <h3>Unity Essentials · 100%</h3>
+                <p>Ruta de aprendizaje de Unity completada y documentada en la Fase 4.</p>
+              </div>
+              <img src="assets/img/evidencia-unity-essentials.webp"
+                   alt="Captura de Unity Learn donde aparece la ruta Elementos esenciales de Unity completada al 100%."
+                   width="1200" height="750" loading="lazy" decoding="async">
+            </article>
+          </div>
+        </div>
+
+        <div class="tools-row reveal" aria-label="Herramientas de producción">
+          <span class="tools-label">Herramientas</span>
+          <ul class="chips chips-lg">
+            <li>Unity 6.6</li>
+            <li>C#</li>
+            <li>TextMeshPro</li>
+            <li>URP 2D</li>
+            <li>Krita</li>
+            <li>WebGL</li>
+            <li>Surge</li>
+            <li>GitHub</li>
+            <li>Vercel</li>
+          </ul>
+        </div>
+
+        <div class="evidence-links reveal">
+          <a class="link-card" href="https://drive.google.com/drive/folders/1AIK5iDFttK36-wm-jRE0Av1IGU3-SCod?usp=drive_link" target="_blank" rel="noopener">
+            <span class="link-kicker">Evidencias</span>
+            <span class="link-title">Carpeta del proyecto en Drive <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="link-card" href="https://youtu.be/okxyoFbpjpA?feature=shared" target="_blank" rel="noopener">
+            <span class="link-kicker">Video</span>
+            <span class="link-title">Explicación de la Fase 3 <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="link-card" href="https://youtu.be/0DLVb4VT6Do?feature=shared" target="_blank" rel="noopener">
+            <span class="link-kicker">Video</span>
+            <span class="link-title">Presentación de la Fase 4 <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 PIEZAS GRÁFICAS ============ -->
+    <section class="section section-alt" id="galeria" aria-labelledby="galeria-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">06</span> Piezas gráficas relevantes</p>
+          <h2 id="galeria-title">El proyecto <em>en imágenes</em></h2>
+          <p class="section-lead">
+            Capturas reales del prototipo y piezas gráficas que hacen parte de la experiencia.
+          </p>
+        </header>
+
+        <div class="gallery-filters reveal" role="group" aria-label="Filtrar piezas gráficas">
+          <button type="button" data-filter="all" aria-pressed="true">Todas</button>
+          <button type="button" data-filter="prototipo" aria-pressed="false">Prototipo</button>
+          <button type="button" data-filter="arte" aria-pressed="false">Arte</button>
+          <button type="button" data-filter="documento" aria-pressed="false">Documentación</button>
+        </div>
+
+        <div class="gallery" id="gallery">
+          <figure class="shot shot-wide reveal" data-cat="prototipo">
+            <button class="shot-btn" type="button"
+              data-full="assets/img/hero.webp"
+              data-caption="Pantalla de inicio con el título del juego, el botón Comenzar y el control de sonido."
+              aria-label="Ampliar: pantalla de inicio del prototipo">
+              <img src="assets/img/hero.webp" alt="Pantalla de inicio del prototipo con el título Taekwondo Interactivo y el botón Comenzar." width="1366" height="768" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="tag">Prototipo</span> Pantalla de inicio</figcaption>
+          </figure>
+
+          <figure class="shot reveal" data-cat="prototipo">
+            <button class="shot-btn" type="button"
+              data-full="assets/img/menu.webp"
+              data-caption="Menú principal: acceso a técnicas y reglamento, y regreso al inicio."
+              aria-label="Ampliar: menú principal">
+              <img src="assets/img/menu.webp" alt="Menú principal con las opciones Técnicas y Reglamento y Volver a Inicio." width="1366" height="768" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="tag">Prototipo</span> Menú principal</figcaption>
+          </figure>
+
+          <figure class="shot reveal" data-cat="prototipo">
+            <button class="shot-btn" type="button"
+              data-full="assets/img/tema-ap-chagi.webp"
+              data-caption="Tema 1: Ap Chagi (patada frontal) y su reglamento."
+              aria-label="Ampliar: tema Ap Chagi">
+              <img src="assets/img/tema-ap-chagi.webp" alt="Pantalla del tema Ap Chagi con la explicación de la patada frontal y su reglamento." width="1366" height="768" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="tag">Prototipo</span> Ap Chagi</figcaption>
+          </figure>
+
+          <figure class="shot reveal" data-cat="prototipo">
+            <button class="shot-btn" type="button"
+              data-full="assets/img/tema-dollyo.webp"
+              data-caption="Tema 2: Dollyo Chagi (patada circular)."
+              aria-label="Ampliar: tema Dollyo Chagi">
+              <img src="assets/img/tema-dollyo.webp" alt="Pantalla del tema Dollyo Chagi con la explicación de la patada circular." width="1366" height="768" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="tag">Prototipo</span> Dollyo Chagi</figcaption>
+          </figure>
+
+          <figure class="shot reveal" data-cat="prototipo">
+            <button class="shot-btn" type="button"
+              data-full="assets/img/tema-puntuacion.webp"
+              data-caption="Tema 3: área de combate y puntuación oficial."
+              aria-label="Ampliar: tema de puntuación">
+              <img src="assets/img/tema-puntuacion.webp" alt="Pantalla del tema Área de Combate y Puntuación con la lista de puntajes." width="1366" height="768" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="tag">Prototipo</span> Área y puntuación</figcaption>
+          </figure>
+
+          <figure class="shot reveal" data-cat="prototipo">
+            <button class="shot-btn" type="button"
+              data-full="assets/img/quiz-pregunta.webp"
+              data-caption="Cuestionario: pregunta 1 de 3 con contador de aciertos."
+              aria-label="Ampliar: pregunta del cuestionario">
+              <img src="assets/img/quiz-pregunta.webp" alt="Cuestionario con la pregunta 1 de 3, tres opciones de respuesta y el contador de aciertos." width="1366" height="768" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="tag">Prototipo</span> Cuestionario</figcaption>
+          </figure>
+
+          <figure class="shot reveal" data-cat="prototipo">
+            <button class="shot-btn" type="button"
+              data-full="assets/img/quiz-incorrecto.webp"
+              data-caption="Retroalimentación tras una respuesta incorrecta, con la opción Repasar técnica."
+              aria-label="Ampliar: retroalimentación del cuestionario">
+              <img src="assets/img/quiz-incorrecto.webp" alt="Mensaje de respuesta incorrecta con la respuesta correcta y el botón Repasar técnica." width="1366" height="768" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="tag">Prototipo</span> Retroalimentación</figcaption>
+          </figure>
+
+          <figure class="shot reveal" data-cat="prototipo">
+            <button class="shot-btn" type="button"
+              data-full="assets/img/quiz-resultado.webp"
+              data-caption="Pantalla de resultado con el total de aciertos y la opción de volver a intentar."
+              aria-label="Ampliar: resultado del cuestionario">
+              <img src="assets/img/quiz-resultado.webp" alt="Pantalla de resultado del cuestionario con el texto Acertaste 1 de 3." width="1366" height="768" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="tag">Prototipo</span> Resultado</figcaption>
+          </figure>
+
+          <figure class="shot shot-art reveal" data-cat="arte">
+            <button class="shot-btn" type="button"
+              data-full="assets/img/fondo.webp"
+              data-caption="Fondo ilustrado utilizado en las pantallas del prototipo."
+              aria-label="Ampliar: fondo ilustrado">
+              <img src="assets/img/fondo.webp" alt="Fondo ilustrado del prototipo con tonos oscuros y elementos del taekwondo." width="1600" height="900" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="tag">Arte</span> Fondo del prototipo</figcaption>
+          </figure>
+
+          <figure class="shot shot-art reveal" data-cat="arte">
+            <button class="shot-btn" type="button"
+              data-full="assets/img/personaje-izq.webp"
+              data-caption="Personaje lateral izquierdo de la pantalla de inicio."
+              aria-label="Ampliar: personaje izquierdo">
+              <img src="assets/img/personaje-izq.webp" alt="Personaje ilustrado que acompaña la pantalla de inicio del prototipo." width="439" height="941" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="tag">Arte</span> Personaje izquierdo</figcaption>
+          </figure>
+
+          <figure class="shot shot-art reveal" data-cat="arte">
+            <button class="shot-btn" type="button"
+              data-full="assets/img/personaje-der.webp"
+              data-caption="Personaje lateral derecho de la pantalla de inicio."
+              aria-label="Ampliar: personaje derecho">
+              <img src="assets/img/personaje-der.webp" alt="Personaje ilustrado que acompaña la pantalla de inicio del prototipo." width="360" height="940" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="tag">Arte</span> Personaje derecho</figcaption>
+          </figure>
+
+          <figure class="shot shot-art reveal" data-cat="arte">
+            <button class="shot-btn" type="button"
+              data-full="assets/img/mascota.webp"
+              data-caption="Artista marcial con mochila, pieza gráfica del proyecto."
+              aria-label="Ampliar: artista marcial con mochila">
+              <img src="assets/img/mascota.webp" alt="Ilustración de un artista marcial con uniforme y mochila." width="900" height="507" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="tag">Arte</span> Artista marcial</figcaption>
+          </figure>
+
+          <figure class="shot shot-wide reveal" data-cat="documento">
+            <button class="shot-btn" type="button"
+              data-full="assets/img/mapa-arquitectura.webp"
+              data-caption="Mapa mental de arquitectura de sistemas multimedia interactivos, elaborado en la Fase 1."
+              aria-label="Ampliar: mapa mental de arquitectura">
+              <img src="assets/img/mapa-arquitectura.webp" alt="Mapa mental en inglés sobre la arquitectura de sistemas multimedia interactivos: usuario, contenido, lógica, tecnologías y plataformas." width="1350" height="759" loading="lazy" decoding="async">
+              <span class="shot-zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="tag">Documentación</span> Mapa mental de arquitectura</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 SISTEMA ============ -->
+    <section class="section" id="sistema" aria-labelledby="sistema-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">07</span> Descripción del sistema interactivo</p>
+          <h2 id="sistema-title">Cómo <em>funciona</em> por dentro</h2>
+          <p class="section-lead">
+            Tres escenas, cinco scripts en C# y un cuestionario que conecta el contenido con la práctica.
+          </p>
+        </header>
+
+        <ol class="flow reveal" aria-label="Flujo de navegación del prototipo">
+          <li class="flow-node">
+            <span class="flow-scene">PantallaInicio</span>
+            <span class="flow-desc">Título, comenzar y sonido</span>
+          </li>
+          <li class="flow-arrow" aria-hidden="true">→</li>
+          <li class="flow-node">
+            <span class="flow-scene">MenuPrincipal</span>
+            <span class="flow-desc">Técnicas y reglamento</span>
+          </li>
+          <li class="flow-arrow" aria-hidden="true">→</li>
+          <li class="flow-node">
+            <span class="flow-scene">Contenido</span>
+            <span class="flow-desc">3 temas y navegación</span>
+          </li>
+          <li class="flow-arrow" aria-hidden="true">⇄</li>
+          <li class="flow-node flow-node-accent">
+            <span class="flow-scene">Cuestionario</span>
+            <span class="flow-desc">Panel emergente · 3 preguntas</span>
+          </li>
+        </ol>
+
+        <div class="system-grid">
+          <article class="system-card reveal">
+            <span class="system-ico" aria-hidden="true">◇</span>
+            <h3>Escenas y navegación</h3>
+            <p>
+              El proyecto se organiza en <strong>PantallaInicio</strong>, <strong>MenuPrincipal</strong>
+              y <strong>Contenido</strong>. El script <code>CambiadorEscenas</code> carga cada escena
+              desde los botones de la interfaz.
+            </p>
+          </article>
+
+          <article class="system-card reveal">
+            <span class="system-ico" aria-hidden="true">▤</span>
+            <h3>Contenido por temas</h3>
+            <p>
+              <code>ControladorContenido</code> guarda los tres temas en un arreglo y permite avanzar,
+              retroceder o saltar a un tema específico desde el cuestionario.
+            </p>
+          </article>
+
+          <article class="system-card reveal">
+            <span class="system-ico" aria-hidden="true">◈</span>
+            <h3>Cuestionario</h3>
+            <p>
+              <code>Cuestionario</code> gestiona tres preguntas de selección múltiple, el contador de
+              aciertos, la retroalimentación y el resultado final.
+            </p>
+          </article>
+
+          <article class="system-card reveal">
+            <span class="system-ico" aria-hidden="true">♪</span>
+            <h3>Audio global</h3>
+            <p>
+              <code>ControladorAudio</code> mantiene la música entre escenas con
+              <code>DontDestroyOnLoad</code> y guarda el estado en <code>PlayerPrefs</code> con la
+              clave <code>audio_activo</code>.
+            </p>
+          </article>
+
+          <article class="system-card reveal">
+            <span class="system-ico" aria-hidden="true">▭</span>
+            <h3>Interfaz adaptable</h3>
+            <p>
+              Los <code>CanvasScaler</code> usan <em>Scale With Screen Size</em> a 1366×768 con
+              <em>match 0.5</em>, para que los elementos se ajusten a distintas resoluciones.
+            </p>
+          </article>
+
+          <article class="system-card reveal">
+            <span class="system-ico" aria-hidden="true">◎</span>
+            <h3>Publicación WebGL</h3>
+            <p>
+              Compilación WebGL con compresión <strong>Gzip</strong> y
+              <strong>Decompression Fallback</strong>, publicada en línea y accesible desde este sitio.
+            </p>
+          </article>
+        </div>
+
+        <div class="quiz-block reveal">
+          <div class="quiz-copy">
+            <h3>Las tres preguntas del cuestionario</h3>
+            <p>
+              Cada respuesta recibe retroalimentación inmediata. Si la respuesta es incorrecta, el
+              usuario puede ir directo al tema relacionado con <em>Repasar técnica</em>.
+            </p>
+          </div>
+          <div class="quiz-list">
+            <details>
+              <summary><span class="q-num">01</span> ¿Con qué parte del pie se impacta en el Ap Chagi?</summary>
+              <p><strong>Respuesta correcta:</strong> A) Metatarso.</p>
+            </details>
+            <details>
+              <summary><span class="q-num">02</span> ¿Cuántos puntos vale una patada directa al peto?</summary>
+              <p><strong>Respuesta correcta:</strong> B) 2 puntos.</p>
+            </details>
+            <details>
+              <summary><span class="q-num">03</span> ¿Cómo se llama la patada circular más usada en combate?</summary>
+              <p><strong>Respuesta correcta:</strong> C) Dollyo Chagi.</p>
+            </details>
+          </div>
+        </div>
+
+        <div class="script-table reveal" role="region" aria-label="Scripts del proyecto" tabindex="0">
+          <table>
+            <caption class="sr-only">Scripts en C# y su función dentro del prototipo</caption>
+            <thead>
+              <tr><th scope="col">Script</th><th scope="col">Función</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>CambiadorEscenas</code></td><td>Carga las escenas del proyecto desde los botones.</td></tr>
+              <tr><td><code>ControladorContenido</code></td><td>Administra los tres temas y la navegación entre ellos.</td></tr>
+              <tr><td><code>Cuestionario</code></td><td>Controla preguntas, respuestas, aciertos y retroalimentación.</td></tr>
+              <tr><td><code>ControladorAudio</code></td><td>Mantiene la música y recuerda si el sonido está activo.</td></tr>
+              <tr><td><code>BotonAudio</code></td><td>Actualiza el botón de sonido y su texto en pantalla.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 RECURSOS ============ -->
+    <section class="section section-alt" id="recursos" aria-labelledby="recursos-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">08</span> Recursos utilizados</p>
+          <h2 id="recursos-title">Herramientas y <em>tecnologías</em></h2>
+        </header>
+
+        <ul class="resource-grid">
+          <li class="resource reveal">
+            <span class="resource-mark">U</span>
+            <h3>Unity 6.6</h3>
+            <p>Motor y editor del proyecto · versión 6000.6.2f1.</p>
+          </li>
+          <li class="resource reveal">
+            <span class="resource-mark">C#</span>
+            <h3>C#</h3>
+            <p>Lógica de navegación, contenido, audio y cuestionario.</p>
+          </li>
+          <li class="resource reveal">
+            <span class="resource-mark">T</span>
+            <h3>TextMeshPro</h3>
+            <p>Textos e interfaz dentro de las escenas.</p>
+          </li>
+          <li class="resource reveal">
+            <span class="resource-mark">2D</span>
+            <h3>URP 2D</h3>
+            <p>Configuración de renderizado del proyecto.</p>
+          </li>
+          <li class="resource reveal">
+            <span class="resource-mark">K</span>
+            <h3>Krita</h3>
+            <p>Piezas gráficas del prototipo.</p>
+          </li>
+          <li class="resource reveal">
+            <span class="resource-mark">W</span>
+            <h3>WebGL</h3>
+            <p>Compilación para ejecutar el prototipo en el navegador.</p>
+          </li>
+          <li class="resource reveal">
+            <span class="resource-mark">S</span>
+            <h3>Surge</h3>
+            <p>Publicación y acceso al prototipo interactivo.</p>
+          </li>
+          <li class="resource reveal">
+            <span class="resource-mark">G</span>
+            <h3>GitHub</h3>
+            <p>Control de versiones y publicación del código y del sitio.</p>
+          </li>
+          <li class="resource reveal">
+            <span class="resource-mark">▲</span>
+            <h3>Vercel</h3>
+            <p>Despliegue del sitio web del proyecto.</p>
+          </li>
+          <li class="resource reveal">
+            <span class="resource-mark">L</span>
+            <h3>Unity Learn</h3>
+            <p>Formación: ruta Unity Essentials completada al 100%.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 09 CRÉDITOS ============ -->
+    <section class="section" id="creditos" aria-labelledby="creditos-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">09</span> Créditos y referencias</p>
+          <h2 id="creditos-title">Autoría y <em>fuentes</em></h2>
+        </header>
+
+        <div class="credits-grid">
+          <article class="credit-card reveal">
+            <h3>Autoría</h3>
+            <p class="credit-name">Sara Maily Campos Calderón</p>
+            <p>Ingeniería Multimedia · ECBTI · UNAD · 2026</p>
+            <dl class="credit-meta">
+              <div><dt>Curso</dt><dd>Proyecto de Ingeniería I – TIC (202456921)</dd></div>
+              <div><dt>Grupo</dt><dd>202456921_35</dd></div>
+              <div><dt>Tutora</dt><dd>Lina Beatriz Forero Rojas</dd></div>
+            </dl>
+          </article>
+
+          <article class="credit-card reveal">
+            <h3>Atribución de recursos</h3>
+            <ul class="attribution">
+              <li>
+                <strong>Sonido de clic:</strong> “Click sound 1”, Paulius Jurgelevičius.
+                Álbum <em>Public Domain</em>.
+              </li>
+              <li>
+                <strong>Música de fondo:</strong> pista <em>fondo</em> incluida en el prototipo
+                (2:47). La autora confirmará la fuente y la licencia para la entrega final.
+              </li>
+              <li>
+                <strong>Tipografías del sitio:</strong> Anton y Manrope, disponibles en Google Fonts
+                bajo SIL Open Font License.
+              </li>
+              <li>
+                <strong>Marca institucional:</strong> logo de la UNAD, usado con fines académicos.
+              </li>
+              <li>
+                <strong>Motor y herramientas:</strong> Unity, TextMeshPro y Krita pertenecen a sus
+                respectivos autores.
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="refs-block reveal">
+          <h3>Referencias</h3>
+          <ol class="refs">
+            <li>
+              Universidad Nacional Abierta y a Distancia. (2026). <em>Guía de aprendizaje – Fase 4:
+              Iteración, pruebas y validación del sistema multimedia</em>. Proyecto de Ingeniería I –
+              TIC, código 202456921.
+            </li>
+            <li>
+              Universidad Nacional Abierta y a Distancia. (2026). <em>Guía de aprendizaje – Fase 5:
+              Publicación web y entrega final del prototipo multimedia</em>. Proyecto de Ingeniería I –
+              TIC, código 202456921.
+            </li>
+            <li>
+              Universidad Nacional Abierta y a Distancia. (s. f.). <em>RAC 1: Identificación del
+              problema y entorno tecnológico</em>. UNAD.
+            </li>
+            <li>
+              Unity Technologies. (s. f.). <em>Unity Learn</em>. https://learn.unity.com/
+            </li>
+            <li>
+              Unity Technologies. (s. f.). <em>Unity documentation</em>. https://docs.unity3d.com/
+            </li>
+            <li>
+              International Olympic Committee. (s. f.). <em>Taekwondo</em>.
+              https://olympics.com/en/sports/taekwondo/
+            </li>
+            <li>
+              Organización de las Naciones Unidas. (s. f.). <em>Objetivos de Desarrollo Sostenible</em>.
+              https://www.un.org/sustainabledevelopment/es/objetivos-de-desarrollo-sostenible/
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10 ACCESO ============ -->
+    <section class="section access-section" id="acceso" aria-labelledby="acceso-title">
+      <div class="wrap">
+        <div class="access-panel reveal">
+          <div class="access-copy">
+            <p class="kicker kicker-light"><span class="kicker-num">10</span> Acceso al prototipo WebGL</p>
+            <h2 id="acceso-title">Juega <em>Taekwondo Interactivo</em></h2>
+            <p class="access-lead">
+              El prototipo está publicado y disponible en línea. Se recomienda abrirlo en un
+              computador, con el navegador actualizado y, si es posible, en pantalla completa.
+            </p>
+
+            <div class="access-actions">
+              <a class="btn btn-gold btn-lg" href="https://taekwondo-interactivo-unad.surge.sh" target="_blank" rel="noopener">
+                Abrir el prototipo
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn-outline btn-lg" href="https://youtu.be/0DLVb4VT6Do?feature=shared" target="_blank" rel="noopener">
+                Ver video de la Fase 4
+              </a>
+            </div>
+
+            <ol class="steps">
+              <li><span>1</span> Abre el enlace en Chrome, Edge o Firefox.</li>
+              <li><span>2</span> Espera unos segundos mientras carga WebGL.</li>
+              <li><span>3</span> Pulsa <strong>Comenzar</strong> y explora el menú.</li>
+            </ol>
+          </div>
+
+          <div class="access-side">
+            <div class="access-info">
+              <h3>Requisitos</h3>
+              <ul>
+                <li>Navegador con soporte para WebGL.</li>
+                <li>Conexión a internet.</li>
+                <li>Se sugiere una pantalla de 1366×768 o superior.</li>
+              </ul>
+            </div>
+            <div class="access-info">
+              <h3>Qué encontrarás</h3>
+              <ul>
+                <li>Tres temas de técnicas y reglamento.</li>
+                <li>Cuestionario con retroalimentación.</li>
+                <li>Música y control de sonido.</li>
+              </ul>
+            </div>
+            <p class="access-note">
+              Si el navegador muestra una versión anterior del juego, recarga con
+              <kbd>Ctrl</kbd> + <kbd>F5</kbd>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/logo-unad.webp" alt="Logo de la Universidad Nacional Abierta y a Distancia (UNAD)" width="700" height="659" loading="lazy" decoding="async">
+        <div>
+          <p class="footer-title">Taekwondo Interactivo</p>
+          <p class="footer-sub">Proyecto de Ingeniería I – TIC · 202456921 · UNAD · 2026</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Enlaces del pie de página">
+        <a href="#sinopsis">Sinopsis</a>
+        <a href="#galeria">Galería</a>
+        <a href="#sistema">Sistema</a>
+        <a href="#creditos">Créditos</a>
+        <a href="#acceso">Jugar</a>
+      </nav>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <p>
+        Sitio académico elaborado por <strong>Sara Maily Campos Calderón</strong>. Las marcas,
+        imágenes y recursos pertenecen a sus respectivos autores.
+      </p>
+      <a class="to-top" href="#top">Volver arriba <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <!-- Visor de imágenes -->
+  <dialog class="lightbox" id="lightbox" aria-label="Visor de piezas gráficas">
+    <div class="lb-inner">
+      <button class="lb-close" type="button" aria-label="Cerrar visor">×</button>
+      <button class="lb-prev" type="button" aria-label="Imagen anterior">‹</button>
+      <img id="lbImg" src="" alt="">
+      <button class="lb-next" type="button" aria-label="Imagen siguiente">›</button>
+      <div class="lb-bar">
+        <p id="lbCap"></p>
+        <span id="lbCount" aria-live="polite"></span>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

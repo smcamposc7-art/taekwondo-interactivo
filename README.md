@@ -1,0 +1,47 @@
+# Taekwondo Interactivo
+
+Aplicación multimedia educativa para consultar y repasar las técnicas básicas y el reglamento
+de puntuación del taekwondo. Proyecto de Ingeniería I – TIC (202456921), Ingeniería Multimedia,
+UNAD – ECBTI, 2026.
+
+**Autora:** Sara Maily Campos Calderón
+**Tutora:** Lina Beatriz Forero Rojas
+**Grupo:** 202456921_35
+
+## Prototipo en línea
+
+https://taekwondo-interactivo-unad.surge.sh
+
+## Estructura del repositorio
+
+```
+Assets/            Proyecto de Unity (escenas, scripts, arte y audio)
+Packages/          Dependencias del proyecto
+ProjectSettings/   Configuración de Unity
+web/               Sitio web del proyecto (HTML, CSS y JS, sin frameworks)
+```
+
+El sitio está en `web/` y se publica como sitio estático. No requiere compilación.
+
+## Ejecutar el sitio en local
+
+Desde la carpeta `web/`:
+
+```
+python -m http.server 8100
+```
+
+Luego abrir `http://127.0.0.1:8100/`.
+
+## Publicación
+
+- **Código:** GitHub
+- **Sitio web:** Vercel, con *Root Directory* = `web` y sin comando de compilación
+- **Prototipo WebGL:** Surge
+
+## Créditos de recursos
+
+- Sonido de clic: “Click sound 1”, Paulius Jurgelevičius (álbum *Public Domain*).
+- Tipografías del sitio: Anton y Manrope (SIL Open Font License).
+- Marca institucional: UNAD, usada con fines académicos.
+- Motor y herramientas: Unity, TextMeshPro y Krita pertenecen a sus respectivos autores.
