@@ -46,6 +46,7 @@ Luego abrir `http://127.0.0.1:8100/`.
 ## Créditos de recursos
 
 - Sonido de clic: “Click sound 1”, Paulius Jurgelevičius (álbum *Public Domain*).
+- Música de fondo: pista de uso libre incluida en el prototipo; el archivo no identifica autor.
 - Tipografías del sitio: Anton y Manrope (SIL Open Font License).
 - Marca institucional: UNAD, usada con fines académicos.
 - Motor y herramientas: Unity, TextMeshPro y Krita pertenecen a sus respectivos autores.
