@@ -8,6 +8,10 @@ UNAD – ECBTI, 2026.
 **Tutora:** Lina Beatriz Forero Rojas
 **Grupo:** 202456921_35
 
+## Sitio web del proyecto
+
+https://taekwondo-interactivo.vercel.app
+
 ## Prototipo en línea
 
 https://taekwondo-interactivo-unad.surge.sh
@@ -35,9 +39,9 @@ Luego abrir `http://127.0.0.1:8100/`.
 
 ## Publicación
 
-- **Código:** GitHub
-- **Sitio web:** Vercel, con *Root Directory* = `web` y sin comando de compilación
-- **Prototipo WebGL:** Surge
+- **Código:** https://github.com/smcamposc7-art/taekwondo-interactivo
+- **Sitio web:** https://taekwondo-interactivo.vercel.app (Vercel, *Root Directory* = `web`, sin compilación)
+- **Prototipo WebGL:** https://taekwondo-interactivo-unad.surge.sh
 
 ## Créditos de recursos
 
